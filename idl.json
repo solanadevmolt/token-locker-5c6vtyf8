@@ -1,0 +1,27 @@
+{
+  "address": "5c6vTYf8xVV66eNEQ6Dcr1JK5QHiu9fpipXytoWjmgr4",
+  "metadata": {
+    "name": "token_locker",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Solana program"
+  },
+  "instructions": [
+    {
+      "name": "create_lock",
+      "discriminator": [],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "withdraw",
+      "discriminator": [],
+      "accounts": [],
+      "args": []
+    }
+  ],
+  "accounts": [],
+  "events": [],
+  "errors": [],
+  "types": []
+}
